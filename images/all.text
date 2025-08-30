@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamza Abdelhaq</title>
+
+    <!-- استدعاء ملف CSS -->
+    <link rel="stylesheet" href="stylesheet.css">
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- مكتبة Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+</head>
+<body>
+    <!-- الهيدر -->
+    <header class="header">
+        <a href="#" class="logo">Hamza Abdelhaq</a>
+
+        <nav class="navbar">
+            <a href="#" style="--i:1" class="active">Home</a>
+            <a href="#about" style="--i:2">About</a>
+            <a href="#" style="--i:3">Skill</a>
+            <a href="#" style="--i:4">Portfolio</a>
+            <a href="#" style="--i:5">Contact</a>
+        </nav>
+    </header>
+
+    <!-- الصفحة الرئيسية -->
+    <section class="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Hamza Abdelhaq</h1>
+            <h3>And I'm a <span class="text"></span></h3>
+            <p>
+                I have already learned Python and C++, and I am now exploring mobile development;
+                although I am not a complete beginner, I am still working on improving my knowledge
+                and practicing more to become a better and more confident developer in the future.
+            </p>
+            <div class="home-sci">
+                <a href="#" style="--i:7"><i class='bx bxl-facebook'></i></a>
+                <a href="#" style="--i:8"><i class='bx bxl-instagram'></i></a>
+                <a href="#" style="--i:9"><i class='bx bxl-whatsapp'></i></a>
+                <a href="#" style="--i:10"><i class='bx bxl-tiktok'></i></a>
+            </div>
+            <a href="#about" class="btn-box">More About Me</a>
+        </div>
+
+        <!-- الصورة داخل دايرة -->
+        <div class="profile">
+            <img src="images/images.png" alt="My Photo">
+        </div>
+    </section>
+
+    <!-- سكشن About -->
+    <section class="about" id="about">
+        <!-- الدايرة الكبيرة داخل الأبـوت -->
+        <div class="profile about-profile">
+            <img src="images/images.png" alt="About Image">
+        </div>
+        <div class="about-text">
+            <h2>About <span>Me</span></h2>
+            <h4>Mobile Developer</h4>
+            <p>I have a strong foundation in programming, having learned both Python and C++. 
+            Through these languages, I gained experience with problem solving, object-oriented 
+            programming, and logical thinking, which have improved the way I approach coding challenges. 
+            While I would not consider myself a complete beginner, I also do not see myself as an expert yet. 
+            I am continuously practicing and expanding my skills so that I can move towards more advanced areas. 
+            One of my biggest goals now is to step into the world of application development. 
+            I want to build real, functional applications that can help people and improve my ability to turn 
+            ideas into working solutions. I am excited about learning mobile and desktop app development, 
+            experimenting with new tools and frameworks, and gradually becoming a confident and professional developer. 
+            This journey is not just about learning syntax or frameworks, but about growing as a problem solver and 
+            someone who can create meaningful software that has real impact.</p>
+            <a href="#" class="btn-box">More About Me</a>
+        </div>
+    </section>
+
+    <section>
+        <div class="services" id="services">
+            <div class="container">
+                <h1 class="sub-title">My <span>Services</span></h1>
+                <div class="services-list">
+                    <div>
+                        <i class='bx bx-code' style='color:#00eeff'  ></i>
+                        <h2>Python Programming</h2>
+                        <p>I have experience in Python where I use it to build simple applications, 
+explore automation, and strengthen my understanding of programming fundamentals. 
+It also helps me improve in problem solving and preparing for future development areas.</p>
+                           <a href="#" class="read">learn more</a>
+                    </div>
+                    <div>
+                        <i class='bx bx-crop' style='color:#00eeff'></i>
+                        <h2>C++ Development</h2>
+                        <p>I have a solid background in C++ where I focus on Object-Oriented Programming (OOP), 
+    data structures, and algorithms. This allows me to build efficient, high-performance 
+    programs and strengthen my problem-solving skills.</p>
+                           <a href="#" class="read">learn more</a>
+                    </div>
+
+                    <div>
+                        <i class='bx bxl-apple' style='color:#00eeff' ></i>
+                        <h2>Problem Solving</h2>
+                        <p>I practice solving different algorithmic and logical challenges to sharpen my analytical skills. 
+    Problem solving helps me think critically, improve efficiency in code, and prepare for 
+    real-world development challenges and competitive programming.</p>
+                           <a href="#" class="read">learn more</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <h1 class="sub-title">My <span>Skills</span></h1>
+
+    <section>
+        <div class="container1" id="Skills">
+            <h1 class="heading1">Technical Skills</h1>
+            <div class="Technical-bars">
+
+
+                <div class="bar">
+                    <div class="info">
+                        <span>C++</span>
+                    </div>
+                    <div class="progress-line C++">
+                        <span></span>
+                    </div>
+                </div>
+
+
+
+                <div class="bar"><i class='bx bxl-python' style='color:#c32ec9'  ></i>
+                    <div class="info">
+                        <span>Python</span>
+                    </div>
+                    <div class="progress-line Python">
+                        <span></span>
+                    </div>
+                </div>
+
+
+
+                <div class="bar"><i class='bx bxl-flutter' style='color:#1296e8' ></i>
+                    <div class="info">
+                        <span>Flutter</span>
+                    </div>
+                    <div class="progress-line Flutter">
+                        <span></span>
+                    </div>
+                </div>
+
+
+
+                <div class="bar">
+                    <div class="info">
+
+                        <span>Dart</span>
+                    </div>
+                    <div class="progress-line Dart">
+                        <span></span>
+                    </div>
+                </div>
+
+
+                
+                <div class="bar"><i class='bx bxl-html5' style='color: #c95d2e' ></i>
+                    <div class="info">
+                        
+                        <span>Html</span>
+                    </div>
+                    <div class="progress-line Html">
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="bar"><i class='bx bxl-css3' style='color:#147bbc' ></i>
+                    <div class="info">
+                        <span>Css</span>
+                    </div>
+                    <div class="progress-line Css">
+                        <span></span>
+                    </div>
+                </div>
+                
+                </div>
+
+            </div>
+        </div>
+        <div class="container1">
+            <h1 class="heading1">Professional Skills</h1>
+            <div class="radial-bars">
+
+                <svg x="0px" y="0px" viewBox="0 0 200 200">
+                    <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                    <circle class="path path-1" cx="100" cy="100" r="80"></circle>
+                </svg>
+                <div class="percentage">90%</div>
+                <div class="text">Creativity</div>
+            </div>
+        </div>
+
+
+        
+            <div class="radial-bars">
+
+                <svg x="0px" y="0px" viewBox="0 0 200 200">
+                    <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                    <circle class="path path-1" cx="100" cy="100" r="80"></circle>
+                </svg>
+                <div class="percentage">65%</div>
+                <div class="text">Communication</div>
+            </div>
+        </div>
+
+
+
+
+        
+            <div class="radial-bars">
+
+                <svg x="0px" y="0px" viewBox="0 0 200 200">
+                    <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                    <circle class="path path-1" cx="100" cy="100" r="80"></circle>
+                </svg>
+                <div class="percentage">75%</div>
+                <div class="text">Problem Solving</div>
+            </div>
+        </div>
+
+
+
+        
+            <div class="radial-bars">
+
+                <svg x="0px" y="0px" viewBox="0 0 200 200">
+                    <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                    <circle class="path path-1" cx="100" cy="100" r="80"></circle>
+                </svg>
+                <div class="percentage">85%</div>
+                <div class="text">Teamwork</div>
+            </div>
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- ملف الجافاسكربت -->
+    <script src="main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'poppins', sans-serif;
+}
+
+body {
+  color: #ededed;
+  background: #081b29;
+}
+
+/* ---------------- Header ---------------- */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 10%;
+  background: #051129;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 25px;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  opacity: 0;
+  animation: slideRight 1s ease forwards;
+}
+
+.navbar a {
+  display: inline-block;
+  font-size: 25px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 35px;
+  transition: .3s;
+  animation: slideTop .5s ease forwards;
+  animation-delay: calc(.2s * var(--i));
+}
+
+.navbar a:hover {
+  color: #0ef;
+}
+
+/* ---------------- Home Section ---------------- */
+.home {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 70px 10% 0;
+  background: url("images/Annotation 2025-08-26 205631.png") no-repeat center center;
+  background-size: cover;
+  gap: 50px;
+}
+
+.home-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.home-content h1 {
+  font-size: 56px;
+  font-weight: 700;
+  margin: -3px 0;
+  opacity: 0;
+  animation: slideRight 1s ease forwards;
+  animation-delay: 1s;
+}
+
+.home-content h3 {
+  font-size: 32px;
+  font-weight: 700;
+  opacity: 0;
+  animation: slideBottom 1s ease forwards;
+  animation-delay: .7s;
+}
+
+.home-content p {
+  font-size: 20px;
+  opacity: 0;
+  animation: slideLeft 1s ease forwards;
+  animation-delay: 1s;
+}
+
+/* صورة البروفايل */
+.profile {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  padding: 10px;
+  background: linear-gradient(135deg, #00e5ff, #008cff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 40px rgba(0, 229, 255, 0.8),
+              0 0 80px rgba(0, 140, 255, 0.6),
+              inset 0 0 20px rgba(0, 229, 255, 0.5);
+  animation: glow 2s infinite alternate;
+}
+
+.profile img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 5px solid #111;
+  object-fit: cover;
+}
+
+/* ---------------- About Section ---------------- */
+.about {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  position: relative;
+  padding: 120px 10%;
+  gap: 1.5rem;
+}
+
+.about-img img {
+  padding-bottom: 20%;
+  max-width: 630px;
+  height: auto;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.about-text h2 {
+  font-size: 60px;
+}
+
+.about-text h2 span {
+  color: #0ef;
+}
+
+.about-text h4 {
+  font-size: 29px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.7;
+  margin: 15px 0 30px;
+}
+
+.about-text p {
+  color: aliceblue;
+  font-size: 20px;
+  line-height: 1.4;
+  margin-bottom: 4rem;
+}
+
+/* ---------------- Services ---------------- */
+#services {
+  color: aliceblue;
+  font-size: 20px;
+  line-height: 1.4;
+  margin-bottom: 4rem;
+}
+
+.sub-title {
+  text-align: center;
+  font-size: 60px;
+  padding-bottom: 70px;
+}
+
+.sub-title span {
+  color: #0ef;
+}
+
+.services-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(259px, 1fr));
+  grid-gap: 40px;
+  margin-top: 50px;
+}
+
+.services-list div {
+  background: transparent;
+  padding: 40px;
+  border-radius: 20px;
+  transition: background 0.5s, transform 0.5s;
+  box-shadow: 1px 1px 20px #012290f7,
+              1px 1px 40px #0053b8f7;
+}
+
+.services-list div i {
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+
+.services-list div h2 {
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.services-list div a {
+  text-decoration: none;
+  font-size: 12px;
+  margin-top: 20px;
+  display: inline-block;
+}
+
+.read {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #0ef;
+  border-radius: 40px;
+  font-size: 16px;
+  color: #081b29;
+  font-weight: 600;
+  animation: slideTop 1s ease forwards;
+  animation-delay: 2s;
+  box-shadow: 0 0 5px #0ef,
+              0 0 25px #0ef;
+}
+
+.read:hover {
+  box-shadow: 0 0 5px cyan,
+              0 0 25px cyan, 0 0 50px cyan,
+              0 0 100px cyan, 0 0 200px cyan;
+}
+
+.services-list div:hover {
+  transform: translateY(-10px);
+}
+
+.container {
+  padding: 90px;
+}
+
+/* ---------------- Skills Section ---------------- */
+section {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.container1 {
+  width: 600px;
+  height: auto;
+  padding: 75px 90px;
+  margin-left: 120px;
+}
+
+.heading1 {
+  text-align: center;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  text-decoration-thickness: 5px;
+  margin-bottom: 50px;
+}
+
+.bar {
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+/* Progress Lines */
+.progress-line {
+  position: relative;
+  width: 100%;
+  height: 10px;
+  background: #111;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.progress-line span {
+  position: absolute;
+  height: 100%;
+  border-radius: 10px;
+  background: #0ef;
+  animation: grow 2s forwards;
+}
+
+@keyframes grow {
+  from { width: 0; }
+  to { width: 90%; }
+}
+
+/* ---------------- Radial Bars (Professional Skills) ---------------- */
+.radial-bars {
+  width: 250px;
+  height: 250px;
+  position: relative;
+  display: inline-block;
+  margin: 20px;
+}
+
+.radial-bars svg {
+  transform: rotate(-90deg);
+  width: 100%;
+  height: 100%;
+}
+
+.progress-bar {
+  fill: none;
+  stroke: #111;
+  stroke-width: 15;
+}
+
+.path {
+  fill: none;
+  stroke: #0ef;
+  stroke-width: 15;
+  stroke-dasharray: 502; /* محيط الدايرة (2πr, r=80) */
+  stroke-dashoffset: 502;
+  animation: progress 2s forwards;
+}
+
+@keyframes progress {
+  to { stroke-dashoffset: 125; } /* 75% مثلا */
+}
+
+.percentage, .text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.percentage {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0ef;
+}
+
+.text {
+  margin-top: 40px;
+  font-size: 16px;
+  color: #fff;
+}
+
+/* ---------------- Animations ---------------- */
+@keyframes slideRight {
+  0% { transform: translateX(-100px); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideLeft {
+  0% { transform: translateX(100px); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideTop {
+  0% { transform: translateY(100px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideBottom {
+  0% { transform: translateY(-100px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes glow {
+  0% {
+    box-shadow: 0 0 30px rgba(0, 229, 255, 0.5),
+                0 0 60px rgba(0, 140, 255, 0.4),
+                inset 0 0 20px rgba(0, 229, 255, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 50px rgba(0, 229, 255, 0.9),
+                0 0 100px rgba(0, 140, 255, 0.7),
+                inset 0 0 30px rgba(0, 229, 255, 0.6);
+  }
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    padding: 40px 5% 0;
+  }
+
+  .home-content h1 {
+    font-size: 32px;
+  }
+
+  .home-content h3 {
+    font-size: 22px;
+  }
+
+  .home-content p {
+    font-size: 16px;
+  }
+
+  .profile {
+    width: 200px;
+    height: 200px;
+  }
+
+  .glow-circle {
+    width: 180px;
+    height: 180px;
+    top: 20px;
+    left: 20px;
+  }
+}
+
+/* ---------------- Social Icons ---------------- */
+.home-sci a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 2px solid #0ef;
+  border-radius: 50%;
+  font-size: 20px;
+  color: #0ef;
+  text-decoration: none;
+  transition: .5s ease;
+  opacity: 0;
+  animation: slideLeft 1s ease forwards;
+  animation-delay: calc(.2s * var(--i));
+  margin: 30px 15px 30px 0;
+}
+
+.home-sci a:hover {
+  background: #0ef;
+  color: #081b29;
+  box-shadow: 0 0 20px #0ef;
+}
+
+/* ---------------- Button ---------------- */
+.btn-box {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #0ef;
+  border-radius: 40px;
+  font-size: 16px;
+  color: #081b29;
+  font-weight: 600;
+  animation: slideTop 1s ease forwards;
+  animation-delay: 2s;
+  box-shadow: 0 0 5px #0ef,
+              0 0 25px #0ef;
+}
+
+.btn-box:hover {
+  box-shadow: 0 0 5px cyan,
+              0 0 25px cyan, 0 0 50px cyan,
+              0 0 100px cyan, 0 0 200px cyan;
+}
